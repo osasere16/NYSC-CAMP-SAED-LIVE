@@ -1,2 +1,3 @@
-# NYSC-CAMP-SAED-LIVE
-Real-Time SAED Evaluation &amp; Intelligent Skill-Matching Command Dashboard for NYSC Camps. During the intense 21-day NYSC orientation camp, managing, grading, and tracking performance for thousands of corps members across various SAED tracks is a massive paper-driven logistical bottleneck.
+README
+​NYSC-CAMP-SAED-LIVE - An interactive full-stack command center built in a 45-minute sprint using Google AI Studio. It aggregates real-time evaluation tracking, simulates continuous field grading inputs, tracks sector performance analytics, and uses automated threshold matching to instantly flag top technical and vocational talent for optimized primary assignments (PPAs).
+​Tech Stack: React, TypeScript, Tailwind CSS, Google AI Studio Build Mode, Cloud Run / Hosting.
